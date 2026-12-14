@@ -1,6 +1,6 @@
 import React from 'react';
 import renderer from 'react-test-renderer';
-import {shallow} from 'enzyme';
+import {shallow, mount} from 'enzyme';
 import TestBackend from 'react-dnd-test-backend';
 import {DragDropContext} from 'react-dnd';
 import {Token} from 'wordmap-lexer';
@@ -125,6 +125,38 @@ describe('AlignmentGrid', () => {
 
     // then
     expect(wrapper).toMatchSnapshot();
+  });
+
+  test('clicking an original-language word calls onSourceTokenClick with its token', () => {
+    // given
+    const onSourceTokenClick = jest.fn();
+    const showPopover = jest.fn();
+    const ConnectedAlignmentGrid = wrapInTestContext(AlignmentGrid);
+    const wrapper = mount(
+      <ConnectedAlignmentGrid
+        alignments={alignmentData['1']['1']}
+        contextId={contextId}
+        onAcceptTokenSuggestion={jest.fn()}
+        onDropSourceToken={jest.fn()}
+        onDropTargetToken={jest.fn()}
+        onCancelSuggestion={jest.fn()}
+        toolsSettings={{}}
+        translate={k => k}
+        showPopover={showPopover}
+        loadLexiconEntry={jest.fn()}
+        isHebrew={false}
+        lexicons={{}}
+        onSourceTokenClick={onSourceTokenClick}
+      />
+    );
+
+    // when
+    wrapper.find('PrimaryToken').at(1).children().first().simulate('click');
+
+    // then
+    expect(onSourceTokenClick).toHaveBeenCalledTimes(1);
+    expect(onSourceTokenClick.mock.calls[0][0].text).toEqual('πολλοὶ');
+    expect(showPopover).toHaveBeenCalledTimes(1);
   });
 
   test('renders undefined Luke 1:81 without crashing', () => {

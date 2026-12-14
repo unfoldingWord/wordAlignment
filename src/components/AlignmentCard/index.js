@@ -124,6 +124,7 @@ class DroppableAlignmentCard extends Component {
       loadLexiconEntry,
       fontSize,
       targetLanguageFontClassName,
+      onSourceTokenClick,
     } = this.props;
     const acceptsTop = canDrop && dragItemType === types.PRIMARY_WORD;
     const acceptsBottom = canDrop && dragItemType === types.SECONDARY_WORD;
@@ -150,6 +151,7 @@ class DroppableAlignmentCard extends Component {
         getLexiconData={getLexiconData}
         lexiconConfigs={lexiconConfigs}
         loadLexiconEntry={loadLexiconEntry}
+        onClick={onSourceTokenClick}
       />
     ));
     const bottomWordCards = targetNgram.map((token, index) => (
@@ -208,6 +210,7 @@ DroppableAlignmentCard.propTypes = {
   getLexiconData: PropTypes.func.isRequired,
   lexiconConfigs: PropTypes.object,
   loadLexiconEntry: PropTypes.func.isRequired,
+  onSourceTokenClick: PropTypes.func, // called with the original-language token that was clicked
 };
 
 DroppableAlignmentCard.defaultProps = {

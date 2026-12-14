@@ -80,6 +80,7 @@ class AlignmentGrid extends Component {
       targetLanguageFont,
       gatewayLanguageCode,
       gatewayLanguageDirection,
+      onSourceTokenClick,
     } = this.props;
     const getLexiconData = this.getLexiconData(gatewayLanguageCode);
     const lexiconConfigs = this.getLexiconConfigs(gatewayLanguageCode, gatewayLanguageDirection);
@@ -134,6 +135,7 @@ class AlignmentGrid extends Component {
                 loadLexiconEntry={loadLexiconEntry}
                 fontSize={fontSize}
                 targetLanguageFontClassName={targetLanguageFontClassName}
+                onSourceTokenClick={onSourceTokenClick}
               />
               {/* placeholder for un-merging primary words */}
               <AlignmentCard
@@ -202,6 +204,7 @@ AlignmentGrid.propTypes = {
   targetLanguageFont: PropTypes.string,
   gatewayLanguageCode: PropTypes.string,
   gatewayLanguageDirection: PropTypes.string,
+  onSourceTokenClick: PropTypes.func, // called with the original-language token that was clicked
 };
 
 AlignmentGrid.defaultProps = {

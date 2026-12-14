@@ -30,7 +30,15 @@ const ScripturePaneContainer = (props) => {
     addObjectPropertyToManifest,
     autoOpenExpandedScripturePane,
     gatewayLanguageDirection,
+    selectedSourceWord,
   } = props;
+  // add the clicked original-language word as the quote, so the panes highlight it and the words aligned to it
+  const highlightContextId = useMemo(() => {
+    if (!contextId || !selectedSourceWord) {
+      return contextId;
+    }
+    return { ...contextId, quote: [selectedSourceWord] };
+  }, [contextId, selectedSourceWord]);
   // lexicon popups use the gateway language's lexicon, falling back to English for each entry
   const getLexiconData = useMemo(() => getLexiconDataForLanguage(gatewayLanguageCode), [gatewayLanguageCode]);
   // font, size and direction for the gateway language's lexicon text in the lexicon popover
@@ -55,7 +63,7 @@ const ScripturePaneContainer = (props) => {
       <ScripturePane
         autoOpenExpandedScripturePane={autoOpenExpandedScripturePane}
         currentPaneSettings={currentPaneSettings}
-        contextId={contextId}
+        contextId={highlightContextId}
         bibles={bibles}
         expandedScripturePaneTitle={expandedScripturePaneTitle}
         showPopover={showPopover}
@@ -97,6 +105,10 @@ ScripturePaneContainer.propTypes = {
   }).isRequired,
   autoOpenExpandedScripturePane: PropTypes.number, // expanded SP is opened if this changes value
   gatewayLanguageDirection: PropTypes.string,
+  selectedSourceWord: PropTypes.shape({ // original-language word to highlight
+    word: PropTypes.string.isRequired,
+    occurrence: PropTypes.number,
+  }),
 };
 
 ScripturePaneContainer.defaultProps = { handleModalOpen: () => {} };

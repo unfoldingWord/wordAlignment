@@ -231,7 +231,9 @@ export class Container extends Component {
     this.handleCommentClick = this.handleCommentClick.bind(this);
     this.handleCommentClose = this.handleCommentClose.bind(this);
     this.handleCommentSubmit = this.handleCommentSubmit.bind(this);
+    this.handleSourceTokenClick = this.handleSourceTokenClick.bind(this);
     this.state = {
+      selectedSourceWord: null, // original-language word last clicked: { word, occurrence }
       loading: false,
       validating: false,
       prevState: undefined,
@@ -294,7 +296,7 @@ export class Container extends Component {
         this.handleToggleComplete(null, true);
       }
     } else {
-      this.setState({ autoOpenExpandedScripturePane: 0 });
+      this.setState({ autoOpenExpandedScripturePane: 0, selectedSourceWord: null });
     }
 
     if (resetWordList) {
@@ -578,6 +580,16 @@ export class Container extends Component {
       this.forceUpdate();
     });
     this.handleResetWordList();
+  }
+
+  /**
+   * Saves the original-language word the user clicked, so the scripture pane can highlight it
+   * @param {Token} token - the clicked original-language token
+   */
+  handleSourceTokenClick(token) {
+    if (token && token.text) {
+      this.setState({ selectedSourceWord: { word: token.text, occurrence: token.occurrence } });
+    }
   }
 
   showExpandedScripturePane() {
@@ -883,6 +895,7 @@ export class Container extends Component {
                 toolApi={api}
                 {...this.props}
                 autoOpenExpandedScripturePane={this.state.autoOpenExpandedScripturePane}
+                selectedSourceWord={this.state.selectedSourceWord}
               />
             </div>
             <div style={styles.alignmentGridWrapper}>
@@ -924,6 +937,7 @@ export class Container extends Component {
                   targetLanguageFont={targetLanguageFont}
                   gatewayLanguageCode={this.props.gatewayLanguageCode}
                   gatewayLanguageDirection={this.props.gatewayLanguageDirection}
+                  onSourceTokenClick={this.handleSourceTokenClick}
                 />
               ) : (
                 <MissingBibleError translate={translate}/>

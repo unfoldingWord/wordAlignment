@@ -53,6 +53,29 @@ describe('Container', () => {
   });
 
   describe('actions', () => {
+    it('source word click should save the word and occurrence for the scripture pane', () => {
+      // given
+      const instance = getContainerInstance(props);
+      const token = { text: 'Παῦλος', occurrence: 2 };
+
+      // when
+      instance.handleSourceTokenClick(token);
+
+      // then
+      expect(instance.state.selectedSourceWord).toEqual({ word: 'Παῦλος', occurrence: 2 });
+    });
+
+    it('source word click without text should not change the selected word', () => {
+      // given
+      const instance = getContainerInstance(props);
+
+      // when
+      instance.handleSourceTokenClick({});
+
+      // then
+      expect(instance.state.selectedSourceWord).toEqual(null);
+    });
+
     it('verseEdit click should open verseEditor', () => {
       // given
       const instance = getContainerInstance(props);

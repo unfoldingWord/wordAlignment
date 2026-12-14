@@ -104,8 +104,13 @@ class PrimaryToken extends Component {
    */
   _handleClick(e) {
     const {
-      translate, token, isHebrew, showPopover, lexiconConfigs,
+      translate, token, isHebrew, showPopover, lexiconConfigs, onClick,
     } = this.props;
+
+    if (onClick) {
+      onClick(token);
+    }
+
     const lexiconData = lexiconHelpers.lookupStrongsNumbers(token.strong, this.props.getLexiconData);
     const positionCoord = e.target;
     const fontSize = isHebrew ? '1.7em' : '1.2em';
@@ -139,6 +144,7 @@ PrimaryToken.propTypes = {
   getLexiconData: PropTypes.func.isRequired,
   lexiconConfigs: PropTypes.object, // font, size and direction of the gateway language's lexicon text
   loadLexiconEntry: PropTypes.func.isRequired,
+  onClick: PropTypes.func, // called with the token when the word is clicked
 };
 
 PrimaryToken.defaultProps = {

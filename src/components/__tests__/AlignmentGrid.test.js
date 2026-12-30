@@ -157,6 +157,7 @@ describe('AlignmentGrid', () => {
     expect(onSourceTokenClick).toHaveBeenCalledTimes(1);
     expect(onSourceTokenClick.mock.calls[0][0].text).toEqual('πολλοὶ');
     expect(showPopover).toHaveBeenCalledTimes(1);
+    expect(showPopover.mock.calls[0][1].props.reference).toEqual(contextId.reference);
   });
 
   test('renders undefined Luke 1:81 without crashing', () => {

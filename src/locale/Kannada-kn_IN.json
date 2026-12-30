@@ -6,6 +6,13 @@
   "morphology": "ಸ್ವರೂಪ ಶಾಸ್ತ್ರ: ",
   "strongs": "ಪ್ರಬಲವಾದ: ",
   "lexicon": "ಶಬ್ದಭಂಡಾರ: ",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "alignments_reset": "ನಿಮ್ಮ ಜೋಡಣೆಗಳಲ್ಲಿನ ಅಮಾನ್ಯವಾಗಿರುವ ಕೆಲವೊಂದನ್ನು ನಿಮ್ಮ ಯೋಜನೆಯಲ್ಲಿ ಬದಲಾವಣೆಗಳನ್ನು ಪತ್ತೆಮಾಡಲಾಗಿದೆ. ಈ ವಚನಗಳು ಪಕ್ಕದ ಪರಿವಿಡಿಯಲ್ಲಿನ ಅನುಬಂಧದ ನಂತರ ಮುರಿದ ಸರಪಳಿಯ ಚಿಹ್ನೆಯನ್ನು ತೋರಿಸುತ್ತವೆ. ",
   "close": "ಮುಕ್ತಾಯಗೊಳಿಸಿರಿ ",
   "load": "Load",

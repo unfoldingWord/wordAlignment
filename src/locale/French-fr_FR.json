@@ -6,6 +6,13 @@
   "morphology": "Morphologie",
   "strongs": "Strong",
   "lexicon": "Lexique",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "alignments_reset": "Des changements ont été détectés dans votre projet qui ont invalidé certains de vos alignements.\nCes versets affichent une icône d'une chaîne cassée à côté de la référence dans le menu latéral.",
   "close": "Fermer",
   "load": "Charger",

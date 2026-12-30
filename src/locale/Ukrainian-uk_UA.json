@@ -6,6 +6,13 @@
   "morphology": "Морфологія:",
   "strongs": "Номер Стронгу:",
   "lexicon": "Лексикон:",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "alignments_reset": "Зміни були виявлені у вашому проекті, які не підтвердили деякі з ваших впорядкувань.\nПіктограма розбитого ланцюжка поруч з посиланням з боку меню.",
   "close": "Закрити",
   "load": "Завантажити",

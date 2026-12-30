@@ -6,6 +6,13 @@
   "morphology": "Морфология:",
   "strongs": "Номер Стронга:",
   "lexicon": "Лексикон:",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "alignments_reset": "В вашем проекте были обнаружены изменения, которые аннулировали некоторые из ваших сопоставлений.\nЭти стихи отображают иконку сломанной цепочки рядом с ссылкой в боковом меню.",
   "close": "Закрыть",
   "load": "Загрузить",

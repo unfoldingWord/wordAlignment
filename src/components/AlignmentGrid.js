@@ -132,6 +132,7 @@ class AlignmentGrid extends Component {
                 showPopover={showPopover}
                 getLexiconData={getLexiconData}
                 lexiconConfigs={lexiconConfigs}
+                reference={contextId.reference}
                 loadLexiconEntry={loadLexiconEntry}
                 fontSize={fontSize}
                 targetLanguageFontClassName={targetLanguageFontClassName}

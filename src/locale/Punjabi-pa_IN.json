@@ -6,6 +6,13 @@
   "morphology": "ਰੂਪ ਵਿਗਿਆਨ:",
   "strongs": "ਸ੍ਟ੍ਰਾਂਗਸ:",
   "lexicon": "ਕੋਸ਼:",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "alignments_reset": "ਤੁਹਾਡੇ ਪ੍ਰੋਜੈਕਟ ਵਿਚ ਤਬਦੀਲੀਆਂ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਹੈ ਜਿਸ ਨੇ ਤੁਹਾਡੀਆਂ ਕੁਝ ਅਲਾਈਨਮੈਂਟਾਂ ਨੂੰ ਅਯੋਗ ਕਰ ਦਿੱਤਾ ਹੈ | ਇਹ ਆਇਤਾਂ ਸਾਈਡ ਮੀਨੂੰ ਵਿਚ ਹਵਾਲੇ ਦੇ ਅੱਗੇ ਇਕ ਟੁੱਟੀ ਲੜੀ ਦਾ ਇਕ ਆਈਕਾਨ ਪ੍ਰਦਰਸ਼ਿਤ ਕਰਦੀਆਂ ਹਨ |.",
   "close": "ਬੰਦ ਕਰੋ",
   "load": "Load",

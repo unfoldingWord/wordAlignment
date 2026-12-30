@@ -1,7 +1,9 @@
 import React, { Component } from 'react';
 import PropTypes from 'prop-types';
 import { DragSource } from 'react-dnd';
-import { WordLexiconDetails, lexiconHelpers } from 'tc-ui-toolkit';
+import {
+  WordLexiconDetails, hasLexiconSenses, lexiconHelpers,
+} from 'tc-ui-toolkit';
 import { Token } from 'wordmap-lexer';
 import * as types from './WordCard/Types';
 // components
@@ -104,7 +106,7 @@ class PrimaryToken extends Component {
    */
   _handleClick(e) {
     const {
-      translate, token, isHebrew, showPopover, lexiconConfigs, onClick,
+      translate, token, isHebrew, showPopover, lexiconConfigs, onClick, reference,
     } = this.props;
 
     if (onClick) {
@@ -114,12 +116,13 @@ class PrimaryToken extends Component {
     const lexiconData = lexiconHelpers.lookupStrongsNumbers(token.strong, this.props.getLexiconData);
     const positionCoord = e.target;
     const fontSize = isHebrew ? '1.7em' : '1.2em';
-    const PopoverTitle = (
+    // the details show the word themselves if the lexicon has senses
+    const PopoverTitle = hasLexiconSenses(lexiconData) ? null : (
       <strong style={{ fontSize }}>{token.text}</strong>
     );
     const wordDetails = (
       <WordLexiconDetails lexiconData={lexiconData} wordObject={token} translate={translate}
-        isHebrew={isHebrew} lexiconConfigs={lexiconConfigs}/>
+        isHebrew={isHebrew} lexiconConfigs={lexiconConfigs} reference={reference}/>
     );
     showPopover(PopoverTitle, wordDetails, positionCoord);
   }
@@ -143,6 +146,7 @@ PrimaryToken.propTypes = {
   showPopover: PropTypes.func.isRequired,
   getLexiconData: PropTypes.func.isRequired,
   lexiconConfigs: PropTypes.object, // font, size and direction of the gateway language's lexicon text
+  reference: PropTypes.object, // verse of the word, to show the sense that the lexicon lists for it
   loadLexiconEntry: PropTypes.func.isRequired,
   onClick: PropTypes.func, // called with the token when the word is clicked
 };

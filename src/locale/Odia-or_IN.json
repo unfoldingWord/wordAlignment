@@ -6,6 +6,13 @@
   "morphology": "ପଦବିଜ୍ଞାନ:",
   "strongs": "ଷ୍ଟ୍ରଙ୍ଗ୍ସ:",
   "lexicon": "ଶବ୍ଦକୋଷ:",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "alignments_reset": "ଆପଣଙ୍କ ପ୍ରୋଜେକ୍ଟରେ ପରିବର୍ତ୍ତନଗୁଡିକ ମିଳିଅଛି ଯାହା ଆପଣଙ୍କର କେତେକ ଏଲାଇନ୍‍‍ମେଣ୍ଟକୁ ଅବୈଧ କରିଅଛି। ଏହି ପଦଗୁଡିକ ପାର୍ଶ୍ଵରେ ଥିବା ତାଲିକାର ପରବର୍ତ୍ତୀ ପ୍ରସଙ୍ଗରେ ଭଙ୍ଗା ଶିକୁଳିର ଗୋଟିଏ ଆଇକନ୍ ଦେଖାଏ।",
   "close": "ବନ୍ଦ କରନ୍ତୁ",
   "load": "Load",

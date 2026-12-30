@@ -6,6 +6,13 @@
   "morphology": "Morfologi:",
   "strongs": "Strongs:",
   "lexicon": "Lexicon:",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "alignments_reset": "Perubahan telah terdeteksi di proyek Anda yang telah membuat sebagian penyelarasan Anda tidak valid.\nAyat-ayat ini menampilkan ikon rantai rusak di sebelah referensi di menu samping.",
   "close": "Tutup",
   "load": "Memuat",

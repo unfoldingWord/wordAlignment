@@ -6,6 +6,13 @@
   "morphology": "મોર્ફોલોજી:",
   "strongs": "પ્રબળ:",
   "lexicon": "લેક્સિકોન:",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "alignments_reset": "તમારા પ્રોજેક્ટમાં ફેરફારો શોધી દેવામાં આવ્યા છે જેણે તમારી કેટલીક ગોઠવણીને અમાન્ય કરી દીધી છે.\nઆ કલમો તૂટેલી સાંકળનું એક ચિહ્ન બાજુના મેનુમાં સંદર્ભની પાસે બતાવે છે.",
   "close": "બંધ કરો",
   "load": "Load",

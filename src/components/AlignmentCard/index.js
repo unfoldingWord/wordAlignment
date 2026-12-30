@@ -121,6 +121,7 @@ class DroppableAlignmentCard extends Component {
       showPopover,
       getLexiconData,
       lexiconConfigs,
+      reference,
       loadLexiconEntry,
       fontSize,
       targetLanguageFontClassName,
@@ -150,6 +151,7 @@ class DroppableAlignmentCard extends Component {
         showPopover={showPopover}
         getLexiconData={getLexiconData}
         lexiconConfigs={lexiconConfigs}
+        reference={reference}
         loadLexiconEntry={loadLexiconEntry}
         onClick={onSourceTokenClick}
       />
@@ -209,6 +211,7 @@ DroppableAlignmentCard.propTypes = {
   showPopover: PropTypes.func.isRequired,
   getLexiconData: PropTypes.func.isRequired,
   lexiconConfigs: PropTypes.object,
+  reference: PropTypes.object,
   loadLexiconEntry: PropTypes.func.isRequired,
   onSourceTokenClick: PropTypes.func, // called with the original-language token that was clicked
 };

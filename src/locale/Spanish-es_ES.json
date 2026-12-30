@@ -6,6 +6,13 @@
   "morphology": "Morfología:",
   "strongs": "Strongs:",
   "lexicon": "Léxico:",
+  "lexicon_popup": {
+    "verse_sense": "Listed for this verse",
+    "other_senses": "Other senses",
+    "senses": "Senses",
+    "more_senses": "and ${count} more",
+    "no_entry": "No entry for this word"
+  },
   "alignments_reset": "Se han detectado cambios en su proyecto que han invalidado algunas de sus alineaciones.\nEstos versículos están marcados con un icono de una cadena rota junto a la referencia en el menú lateral.",
   "close": "Cerrar",
   "load": "Cargar",
